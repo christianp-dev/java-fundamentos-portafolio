@@ -1,0 +1,17 @@
+@"
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# Java / Maven
+*.class
+target/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Secretos
+.env
+"@ | Set-Content .gitignore -Encoding utf8
