@@ -1,0 +1,30 @@
+package laboratorio.math;
+
+public class UsoMath {
+
+    public static void main(String[] args) {
+
+        int raiz = (int) Math.sqrt(9);                       //3
+        double raiz2 = Math.sqrt(9);                         //3.0
+        double raiz3 = Math.sqrt(10);                       //3. y lasposicionesdelosdecimales posd.TODS? resp.15-17cifras
+
+        System.out.println("Tipo int32 👀:  " + raiz);           //32b
+        System.out.println("Tipo double: " + raiz2);            //64b
+        System.out.println("Tipo double (RAIZ no exacta): " + raiz3);
+
+        //producto
+        double precio = 5.56;
+
+        System.out.println("tipo declarado como double->: "+ precio +" es "+ (int) precio); //5
+        System.out.println("funcion Math-> : " + precio + " devuelve " + Math.round(precio) );
+
+        // round y pow
+        double num1 = 9.7;
+        int redondeado = (int) Math.round(num1);
+        System.out.println(redondeado);                                                 //10
+
+        System.out.println(Math.pow(2, 5));                                                 //2ala5 sin decimal?
+
+    }
+
+}
