@@ -18,6 +18,12 @@ public class UsoString {
         System.out.println(productoUno.toUpperCase());                      //CHAMPU
         System.out.println(productoUno);                                      // champu
 
+        System.out.println(" - - ");
+
+        String buscador = "chamPu";
+        System.out.println(productoUno.equals(buscador));                   //f, equals (distingueM y minusculas)
+        System.out.println(productoUno.equalsIgnoreCase(buscador));         //t, equalsIhnore (no ditingue M yminusculas)
+
 
     }
 }
