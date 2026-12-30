@@ -24,6 +24,20 @@ public class UsoMath {
         System.out.println(redondeado);                                                 //10
 
         System.out.println(Math.pow(2, 5));                                                 //2ala5 sin decimal?
+        System.out.println( " -- - ");
+
+        //API
+        int precioServicioA = 900;
+        int precioServicioB = 1150;
+
+        int precioServicio = Math.max(precioServicioA, precioServicioB);        //precioA
+        System.out.println(precioServicio);
+        System.out.println(Math.min(precioServicioA, precioServicioB));         //precioB
+
+        //
+        System.out.println("- -");
+        double octeto = Math.pow(2,7);
+        System.out.println("el resultado es: " + octeto );      //128
 
     }
 
