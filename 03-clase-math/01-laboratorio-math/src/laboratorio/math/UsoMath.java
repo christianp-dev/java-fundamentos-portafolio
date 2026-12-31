@@ -34,10 +34,30 @@ public class UsoMath {
         System.out.println(precioServicio);
         System.out.println(Math.min(precioServicioA, precioServicioB));         //precioB
 
-        //
+        //potencia
         System.out.println("- -");
         double octeto = Math.pow(2,7);
         System.out.println("el resultado es: " + octeto );      //128
+
+        //desbordamiento
+        System.out.println("--");
+        int numeroBase = 25;
+        int numeroExponente = 260;
+        int fueraDeRango = (int) Math.pow(numeroBase, numeroExponente);
+        System.out.println("Resulatado de " + numeroBase + " ^" +  numeroExponente + " = " + fueraDeRango); //int-> tiene un limite
+
+        //abs
+        System.out.println("ABS");
+        System.out.println(Math.abs(-18));                      //18
+        System.out.println(Math.max(-18, -12));                 //-12
+
+        //metodos adicionales clase amth
+        System.out.println("-Math.");
+        System.out.println(Math.min(256, 512));             //256
+        System.out.println(Math.round(4.5));                //5
+        System.out.println(Math.floor(4.5));                //4.0
+        System.out.println(Math.ceil(4.5));                 //5.0
+
 
     }
 
